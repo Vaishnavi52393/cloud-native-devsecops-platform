@@ -1,42 +1,157 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cloud Native DevSecOps Platform</title>
+
     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
         body {
             font-family: Arial, sans-serif;
-            background: #101827;
-            color: white;
-            text-align: center;
-            padding: 70px 20px;
+            background: #0f172a;
+            color: #f8fafc;
+            padding: 50px 20px;
         }
+
         .container {
-            max-width: 700px;
+            max-width: 900px;
             margin: auto;
-            padding: 35px;
             background: #1e293b;
-            border-radius: 15px;
+            padding: 40px;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.3);
         }
-        h1 { color: #38bdf8; }
-        .status { color: #4ade80; font-weight: bold; }
-        li { margin: 12px; }
+
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+            font-size: 32px;
+        }
+
+        .subtitle {
+            color: #cbd5e1;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .status {
+            display: inline-block;
+            background: #14532d;
+            color: #4ade80;
+            padding: 12px 22px;
+            border-radius: 25px;
+            font-weight: bold;
+            margin-bottom: 35px;
+        }
+
+        h2 {
+            margin: 25px 0 20px;
+            color: #38bdf8;
+        }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .tech-card {
+            background: #334155;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #475569;
+            font-weight: bold;
+        }
+
+        .implemented {
+            color: #4ade80;
+        }
+
+        .upcoming {
+            color: #facc15;
+        }
+
+        .note {
+            color: #cbd5e1;
+            margin-top: 20px;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        footer {
+            margin-top: 35px;
+            color: #94a3b8;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 25px 18px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+        }
     </style>
 </head>
+
 <body>
+
     <div class="container">
+
         <h1>Cloud Native DevSecOps Platform</h1>
-        <h2>Welcome to My DevOps Project!</h2>
-        <p class="status">Application Status: Running</p>
-        <h3>Technology Stack</h3>
-        <ul style="list-style-position: inside;">
-            <li>Linux</li>
-            <li>Docker and Docker Compose</li>
-            <li>Jenkins CI/CD</li>
-            <li>Kubernetes and Helm</li>
-            <li>Terraform and Ansible</li>
-            <li>Prometheus and Grafana</li>
-            <li>AWS Cloud</li>
-        </ul>
+
+        <p class="subtitle">
+            End-to-End Cloud Native DevSecOps and GitOps Automation Platform
+        </p>
+
+        <div class="status">
+            ● Application Status: Running
+        </div>
+
+        <h2>Implemented Technologies</h2>
+
+        <div class="tech-grid">
+            <div class="tech-card implemented">✓ Linux</div>
+            <div class="tech-card implemented">✓ Docker</div>
+            <div class="tech-card implemented">✓ Docker Compose</div>
+            <div class="tech-card implemented">✓ Nginx</div>
+            <div class="tech-card implemented">✓ Git & GitHub</div>
+        </div>
+
+        <h2>Upcoming Technologies</h2>
+
+        <div class="tech-grid">
+            <div class="tech-card upcoming">⏳ Jenkins CI/CD</div>
+            <div class="tech-card upcoming">⏳ Kubernetes</div>
+            <div class="tech-card upcoming">⏳ Helm</div>
+            <div class="tech-card upcoming">⏳ Terraform</div>
+            <div class="tech-card upcoming">⏳ Ansible</div>
+            <div class="tech-card upcoming">⏳ Prometheus</div>
+            <div class="tech-card upcoming">⏳ Grafana</div>
+            <div class="tech-card upcoming">⏳ AWS Cloud</div>
+        </div>
+
+        <p class="note">
+            This project is being developed step by step to demonstrate
+            containerization, CI/CD automation, infrastructure as code,
+            orchestration, security and monitoring.
+        </p>
+
+        <footer>
+            Cloud Native DevSecOps Platform | Learning by Building
+        </footer>
+
     </div>
+
 </body>
 </html>
